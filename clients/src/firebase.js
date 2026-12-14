@@ -5,12 +5,12 @@ import { initializeApp } from "firebase/app";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBIASu3V85g89G32PDbFHoI9xxCWSq7wUo",
-  authDomain: "blog-project-9160b.firebaseapp.com",
-  projectId: "blog-project-9160b",
-  storageBucket: "blog-project-9160b.appspot.com",
-  messagingSenderId: "917068501095",
-  appId: "1:917068501095:web:a78f2e61604d8c4cbe84c2"
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
+  authDomain: process.env.REACT_APP_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.REACT_APP_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.REACT_APP_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.REACT_APP_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.REACT_APP_FIREBASE_APP_ID
 };
 
 // Initialize Firebase
